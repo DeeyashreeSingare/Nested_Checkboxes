@@ -1,0 +1,48 @@
+[
+  {
+    "id": 1,
+    "label": "Frontend",
+    "checked": false,
+    "children": [
+      {
+        "id": 2,
+        "label": "React",
+        "checked": false,
+        "children": [
+          {
+            "id": 3,
+            "label": "Hooks",
+            "checked": false
+          },
+          {
+            "id": 4,
+            "label": "Redux",
+            "checked": false
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "label": "Vue",
+        "checked": false
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "label": "Backend",
+    "checked": false,
+    "children": [
+      {
+        "id": 7,
+        "label": "Node.js",
+        "checked": false
+      },
+      {
+        "id": 8,
+        "label": "Java",
+        "checked": false
+      }
+    ]
+  }
+]
